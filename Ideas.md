@@ -12,3 +12,4 @@ It is a table based on the **MoSCoW** method. Feel free to add ideas to this lis
 | Editable commands list                              | Yes  | No     | No    | No    |
 | Fully web based administration                      | No   | No     | Yes   | No    |
 | Remove unreachable routers from the list            | No   | Yes    | No    | No    |
+| LDAP / SQL databases based authentication           | Yes  | No     | No    | No    |
